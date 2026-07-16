@@ -1,0 +1,8 @@
+{
+  "name": "Vector: Gestão de Demandas",
+  "description": "Sistema de gestão, governança e priorização de demandas baseado na Matriz GUT (Gravidade, Urgência e Tendência).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
